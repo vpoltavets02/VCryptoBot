@@ -1,0 +1,35 @@
+spring:
+  datasource:
+    username: postgres
+    password: postgres
+    url: jdbc:postgresql://localhost:5432/v_crypto_bot
+
+telegram:
+  api:
+    bot:
+      secret-token: 7815853954:AAETpcoYu4a9TnURV2KyYkAAdOh56IYJKSA
+      username: VCryptoInfoBot
+      webhook-path: webhook-path
+
+aws:
+  s3:
+    bucketName: vcryptoinfobot
+    accessKey: AKIA2UC3ENWS7JEUAPC2
+    secretKey: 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
+
+api:
+  keys:
+    binance:
+      api-key: 9HzRg76C9hzka3Yp9hdKlscVkSkDntsulhdfTxgCZHoXqS4KNGreeVYBtL7bnx8K
+      secret-key: QQRqwUJ4nsoMlQepJ6o2X4uxTbHXCSuI5CJFRK5Ofl6vYSX4nA8vzDWRZZkJoLqw
+    coinbase:
+      api-key: organizations/c53edf77-a3cc-430f-bdf1-a0d3dad9c209/apiKeys/f9dbbe91-b031-4271-b576-96233ea90796
+      secret-key: MHcCAQEEIJfbr04NIXTndrJ0GPqPPzBjMFxFVHAT0+FKDnte+n7poAoGCCqGSM49\nAwEHoUQDQgAEG+g0O1JxCMxXAszro16Q1qLZT4/q/O74skEy6jhs+kbQ0Ty+5spX\nH8eVqMr9Fgv+MaNf053zbXEV0mGu1T7R9w==
+    kucoin:
+      api-key: 67635932a38c900001e20cd7
+      secret-key: 9c2ede94-f01c-4e37-ab21-20e600fdd165
+
+scheduler:
+  cron:
+    request-actual-rate: 0,15,30,45 * * * * *
+    process-data-save: 0 59 23 * * *
